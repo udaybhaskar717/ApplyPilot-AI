@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+applypilot_data/
+candidate_profile.json
+standard_answers.json
+application_history.json
+answer_packs/
+*.pdf
+discovered_jobs.csv
